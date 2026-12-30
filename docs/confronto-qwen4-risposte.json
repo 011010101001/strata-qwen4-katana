@@ -1,0 +1,92 @@
+[
+ {
+  "n": 1,
+  "q": "In che anno fu fondata l'Accademia Nazionale dei Lincei? Rispondi in una frase.",
+  "answer": "L'Accademia Nazionale dei Lincei fu fondata a Roma nel 1603 per iniziativa di Federico Cesi e di alcuni altri giovani studiosi.",
+  "reasoning": "The Accademia Nazionale dei Lincei was founded in 1603 (some sources say 1602 or 1603). It was founded in Rome in 1603 by Federico Cesi, Francesco Stelluti, Giovanni Battista Oliveri, Annibale Collivaccino, and Paolo Malvezzi. Officially founded 17 October 1603? Actually the founding is often dated 1603, with the name \"Accademia dei Lincei\" from the lynx. Some sources say 1602. The commonly cited date is 1603.\n\nAnswer in one sentence.",
+  "wall_s": 3.5,
+  "tok_s": 68.9,
+  "tokens": 175
+ },
+ {
+  "n": 2,
+  "q": "Chi ha scritto 'Le citta' invisibili' e in che anno? Una frase.",
+  "answer": "«Le città invisibili» fu scritto da Italo Calvino e pubblicato nel 1972.",
+  "reasoning": "The user asks in Italian: \"Chi ha scritto 'Le città invisibili' e in che anno? Una frase.\" — Who wrote \"Le città invisibili\" and in what year? One sentence.\n\nItalo Calvino, 1972.",
+  "wall_s": 1.5,
+  "tok_s": 68.5,
+  "tokens": 79
+ },
+ {
+  "n": 3,
+  "q": "Qual e' il fiume piu' lungo d'Italia e quanto e' lungo? Una frase.",
+  "answer": "Il fiume più lungo d'Italia è il Po, che si estende per circa 652 chilometri.",
+  "reasoning": "The user asks in Italian: \"What is the longest river in Italy and how long is it? One sentence.\"\n\nThe longest river in Italy is the Po, about 652 km (some sources say 600 km, others 652 km). The Po is entirely within Italy, so it's the longest river in Italy. Length commonly cited: 652 km.\n\nAnswer in one sentence, in Italian.",
+  "wall_s": 2.1,
+  "tok_s": 73.7,
+  "tokens": 116
+ },
+ {
+  "n": 4,
+  "q": "Quante coppie di cromosomi ha l'essere umano e quale cromosoma determina il sesso maschile? Una frase.",
+  "answer": "L'essere umano ha 23 coppie di cromosomi (46 in totale), e il cromosoma Y — in particolare il gene SRY che vi si trova — determina il sesso maschile.",
+  "reasoning": "The user asks in Italian: \"How many pairs of chromosomes does a human have and which chromosome determines male sex? One sentence.\"\n\nHuman: 23 pairs of chromosomes (46 total). The Y chromosome determines male sex (specifically the SRY gene on the Y).\n\nOne sentence answer.",
+  "wall_s": 2.1,
+  "tok_s": 64.4,
+  "tokens": 106
+ },
+ {
+  "n": 5,
+  "q": "Chi ha formulato il principio di indeterminazione e in che anno? Una frase.",
+  "answer": "Werner Heisenberg formulò il principio di indeterminazione nel 1927.",
+  "reasoning": "The uncertainty principle: Werner Heisenberg, 1927.",
+  "wall_s": 0.8,
+  "tok_s": 75.0,
+  "tokens": 36
+ },
+ {
+  "n": 6,
+  "q": "Qual e' la capitale dell'Australia e perche' non e' Sydney? Due frasi.",
+  "answer": "La capitale dell'Australia è Canberra. Non è Sydney perché le due città rivali, Sydney e Melbourne, entrambe претенdevano a quel ruolo, e nel 1908 si trovò un compromesso scegliendo un sito neutro, a circa 500 km da entrambe, che nel 1913 divenne la sede del parlamento federale (Sydney restò sede del governo fino al 1927).",
+  "reasoning": "The user asks in Italian: \"What is the capital of Australia and why isn't it Sydney? Two sentences.\"\n\nAnswer: Canberra. Why not Sydney: because of a compromise between Sydney and Melbourne (both wanted to be capital) — in 1908 a site was chosen midway between them, named Canberra (from Aboriginal word meaning \"meeting place\" / \"gathering place\"), and it became the capital in 1913. Also Sydney was the seat of colonial government until 1927 (Parliament House moved).\n\nTwo sentences required.",
+  "wall_s": 3.8,
+  "tok_s": 63.0,
+  "tokens": 210
+ },
+ {
+  "n": 7,
+  "q": "In che anno cade convenzionalmente la fine dell'Impero romano d'Occidente e con quale evento? Una frase.",
+  "answer": "Convenzionalmente nel **476 d.C.**, quando il generale Odoacer depose l'ultimo imperatore Romulo Augustolo, ponendo fine al titolo di imperatore d'Occidente.",
+  "reasoning": "The user asks in Italian: \"In what year does the fall of the Western Roman Empire conventionally fall and with which event? One sentence.\"\n\nAnswer: 476 AD, with the deposition of the last emperor Romulus Augustulus by Odoacer (who then sent the imperial regalia to Constantinople / ended the Western emperorship).\n\nOne sentence.",
+  "wall_s": 2.7,
+  "tok_s": 53.4,
+  "tokens": 120
+ },
+ {
+  "n": 8,
+  "q": "Qual e' la formula chimica dell'acido solforico e qual e' il numero di ossidazione dello zolfo in esso? Una frase.",
+  "answer": "L'acido solforico ha formula **H₂SO₄** e lo zolfo vi è con numero di ossidazione **+6** (dato che l'ossigeno è −2 e l'idrogeno +1: 2(+1) + x + 4(−2) = 0 → x = +6).",
+  "reasoning": "The user asks in Italian: chemical formula of sulfuric acid and oxidation number of sulfur in it. One sentence.\n\nH2SO4, sulfur is +6.",
+  "wall_s": 1.9,
+  "tok_s": 75.9,
+  "tokens": 109
+ },
+ {
+  "n": 9,
+  "q": "Chi ha dipinto 'La Scuola di Atene' e dove si trova l'affresco? Una frase.",
+  "answer": "L'affresco *La Scuola di Atene* fu dipinto da Raffaello Sanzio (1509–1510) e si trova nella Stanza della Segnatura, nei Musei Vaticani.",
+  "reasoning": "The user asks in Italian: who painted \"La Scuola di Atene\" and where is the fresco located. One sentence.\n\nAnswer: Raphael (Raffaello Sanzio), painted 1509-1510, in the Stanza della Segnatura in the Vatican (Palazzo Apostolico, Vatican City, Rome).",
+  "wall_s": 2.2,
+  "tok_s": 66.1,
+  "tokens": 120
+ },
+ {
+  "n": 10,
+  "q": "Cosa afferma la legge di Hubble-Lemaitre e cosa rappresenta la costante H0? Due frasi.",
+  "answer": "**La legge di Hubble–Lemaître** afferma che la velocità di recessione di una galassia è direttamente proporzionale alla sua distanza da noi (v = H₀·d): più un corpo è lontano, più rapidamente si allontana, segno dell'espansione dell'Universo.\n\n**La costante H₀** è il coefficiente di proporzionalità che esprime il tasso attuale di espansione cosmica, cioè la velocità di recessione per unità di distanza (tipicamente ~70 km/s per megaparsec), il cui inverso dà l'età \"hubbleana\" dell'Universo.",
+  "reasoning": "The user asks in Italian: \"What does the Hubble-Lemaître law state and what does the H0 constant represent? Two sentences.\"\n\nAnswer in Italian, two sentences.\n\nHubble–Lemaître law: recession velocity of a galaxy is proportional to its distance from us: v = H0 · d. H0 is the constant of proportionality, the recession rate per unit distance (e.g., ~70 km/s per Mpc), which equals the inverse of the Hubble time and characterizes the current expansion rate of the universe.\n\nTwo sentences.",
+  "wall_s": 4.0,
+  "tok_s": 70.7,
+  "tokens": 253
+ }
+]
