@@ -118,6 +118,12 @@ Si scelgono con `--model <nome>` nello stesso comando `strata launch`. Per elenc
 
 ## 6. Test
 
+### 6.1 Test di codice (7 task)
+
+`python scripts/test-coder.py --port 8088 --label "Strata Qwen4 256k MTP" --max-tokens 4096` → **6/7 passati, 74,9 tok/s** (dettagli e confronto: [`docs/test-coder.md`](docs/test-coder.md)).
+
+### 6.2 Needle test 255k
+
 ```sh
 # richiede il server attivo su :8088 (preset qwen4-256k)
 python scripts/test-strata-256k.py

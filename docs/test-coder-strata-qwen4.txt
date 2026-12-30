@@ -1,0 +1,40 @@
+==============================================================================
+MODELLO: Strata Qwen4 GSQ-RCO-Q3_K_XXS 256k MTP   (porta 8088, temperatura 0.00)
+==============================================================================
+merge_intervals        PASS  1196 tok   15.8 s   75.7 tok/s  
+rotated_search         PASS   501 tok    6.3 s   79.7 tok/s  
+bugfix_median          PASS   311 tok    4.3 s   71.7 tok/s  
+longest_palindrome     PASS  1116 tok   14.8 s   75.5 tok/s  
+add_strings            FAIL   954 tok   12.7 s   75.1 tok/s  
+    --- codice ---
+    def add_strings(a: str, b: str) -> str:
+        """
+        Somma due interi non negativi rappresentati come stringhe.
+    
+        Nessun uso di int()/float(): si lavora cifra per cifra, da destra,
+        gestendo il carry e lunghezze diverse.
+    
+        >>> add_strings('123', '456')
+        '579'
+        >>> add_strings('0', '0')
+        '0'
+        >>> add_strings('999', '1')
+        '1000'
+        >>> add_strings('5', '1234')
+        '1239'
+        
+    --- errore ---
+    123 + 456 = 579
+    0 + 0 = 0
+    999 + 1 = 1000
+    5 + 1234 = 1239
+    007 + 003 = 10
+    99999999999999999999 + 1 = 100000000000000000000
+    Traceback (most recent call last):
+      File "C:\Users\socia\AppData\Local\Temp\test_coder_33564.py", line 54, in <module>
+        assert add_strings("","5") == "5"
+               ~~~~~~~~~~
+kth_smallest_vincoli   PASS  1342 tok   16.9 s   79.3 tok/s  
+bugfix_default_mutabile PASS   429 tok    7.3 s   59.1 tok/s  
+------------------------------------------------------------------------------
+RISULTATO: 6/7 passati   |   media 74.9 tok/s   |   5849 token in 78.1 s

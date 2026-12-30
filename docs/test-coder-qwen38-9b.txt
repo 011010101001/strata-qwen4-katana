@@ -1,0 +1,51 @@
+==============================================================================
+MODELLO: Qwen3.8-9B-Distill   (porta 8098, temperatura 0.00)
+==============================================================================
+merge_intervals        FAIL   409 tok   10.1 s   40.7 tok/s  
+    --- codice ---
+    def merge_intervals(intervals: list[list[int]]) -> list[list[int]]:
+        """
+        Unisce gli intervalli chiusi sovrapposti o adiacenti.
+    
+        Args:
+            intervals: Lista di intervalli chiusi [start, end].
+    
+        Returns:
+            Lista di intervalli ordinati e fusi.
+    
+        Examples:
+            >>> merge_intervals([[1, 3], [2, 6], [8, 10], [15, 18]])
+            [[1, 6], [8, 10], [15, 18]]
+            >>> merge_in
+    --- errore ---
+    Traceback (most recent call last):
+      File "C:\Users\socia\AppData\Local\Temp\test_coder_27908.py", line 50, in <module>
+        assert N(merge_intervals([(1,2),(2,3)])) == [[1,3]]
+                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+      File "C:\Users\socia\AppData\Local\Temp\test_coder_27908.py", line 39, in merg
+rotated_search         PASS   238 tok    5.7 s   41.5 tok/s  
+bugfix_median          PASS    80 tok    2.0 s   40.4 tok/s  
+longest_palindrome     PASS   415 tok   10.0 s   41.6 tok/s  
+add_strings            PASS   220 tok    5.3 s   41.5 tok/s  
+kth_smallest_vincoli   FAIL   547 tok   13.1 s   41.8 tok/s  
+    --- codice ---
+    def kth_smallest(nums: list[int], k: int) -> int:
+        """
+        Restituisce il k-esimo elemento più piccolo di una lista di interi.
+        k è 1-based (k=1 => minimo, k=len(nums) => massimo).
+        
+        Non utilizza: sorted(), .sort(), heapq, bisect, statistics, min().
+        
+        Approccio: Quickselect (algoritmo di selezione in-place).
+        Complessità media: O(n), peggio caso O(n^2).
+        """
+        if not nu
+    --- errore ---
+    Traceback (most recent call last):
+      File "C:\Users\socia\AppData\Local\Temp\test_coder_27908.py", line 56, in <module>
+        assert kth_smallest([3,1,4,1,5],5)==5
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    AssertionError
+bugfix_default_mutabile PASS    36 tok    0.9 s   39.2 tok/s  
+------------------------------------------------------------------------------
+RISULTATO: 5/7 passati   |   media 41.3 tok/s   |   1945 token in 47.1 s
