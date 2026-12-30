@@ -1,0 +1,7 @@
+EMAIL fabio@webngo.net -> 12,13,14,18,33
+EMAIL fvisentin@apicepa.com -> 15,16,19
+EMAIL info@safefloor.life -> 27,28,29
+EMAIL mario@email.it -> 1,2,3,4,5,6,7,8,9,10,11
+PHONE 3331234567 -> 1,2,3,4,5,6,7,8,9,10,11
+PHONE 3486955902 -> 12,13,14,15,16,17,18,19
+TOTALI email=4 (22) telefono=2 (19)
