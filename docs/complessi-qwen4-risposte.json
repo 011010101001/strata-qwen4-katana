@@ -1,0 +1,72 @@
+[
+ {
+  "n": 1,
+  "q": "Un serbatoio si riempie con un rubinetto in 4 ore e si svuota con uno scarico in 6 ore. Se apro entrambi partendo da vuoto, in quanto tempo si riempie? Mostra i passaggi.",
+  "answer": "## Dati\n\n- Rubinetto (riempimento): serbatoio pieno in **4 ore**\n- Scarico (svuotamento): serbatoio vuoto in **6 ore**\n- Partenza: serbatoio **vuoto**, entrambe le aperture aperte contemporaneamente\n\n## Passo 1: velocità del rubinetto\n\nIn 1 ora il rubinetto riempie:\n\n$$v_{\\text{riempimento}} = \\frac{1}{4} \\text{ serbatoio/ora}$$\n\n## Passo 2: velocità dello scarico\n\nIn 1 ora lo scarico svuota:\n\n$$v_{\\text{scarico}} = \\frac{1}{6} \\text{ serbatoio/ora}$$\n\n## Passo 3: velocità netta\n\nLe due azioni sono opposte, quindi si sottraggono:\n\n$$v_{\\text{netta}} = \\frac{1}{4} - \\frac{1}{6}$$\n\nMCM di 4 e 6 = 12:\n\n$$v_{\\text{netta}} = \\frac{3}{12} - \\frac{2}{12} = \\frac{1}{12} \\text{ serbatoio/ora}$$\n\nPoiché il risultato è positivo, il serbatoio **si riempie** (il rubinetto vince sullo scarico).\n\n## Passo 4: tempo necessario\n\n$$t = \\frac{\\text{serbatoio totale}}{v_{\\text{netta}}} = \\frac{1}{\\tfrac{1}{12}} = 12 \\text{ ore}$$\n\n## Risposta\n\n**Il serbatoio si riempie in 12 ore.**\n\n### Verifica\n\nIn 12 ore:\n- il rubinetto immette $12 \\times \\frac{1}{4} = 3$ serbatoi\n- lo scarico elimina $12 \\times \\frac{1}{6} = 2$ serbatoi\n- netto: $3 - 2 = 1$ serbatoio pieno ✓",
+  "wall_s": 7.0,
+  "tok_s": 84.3
+ },
+ {
+  "n": 2,
+  "q": "Si lanciano due dadi onesti. Qual e' la probabilita' che la somma sia 7? Esprimi in frazione e mostra il conto.",
+  "answer": "## Risposta\n\n**P(somma = 7) = 1/6**\n\n## Il calcolo\n\n**1. Numero totale di risultati possibili**\n\nOgni dado ha 6 facce, e i due lanci sono indipendenti:\n\n$$6 \\times 6 = 36 \\text{ coppie equiprobabili}$$\n\n**2. Coppie favorevoli (somma = 7)**\n\nElenchiamo tutte le coppie $(a, b)$ con $a + b = 7$:\n\n| Primo dado | Secondo dado |\n|---|---|\n| 1 | 6 |\n| 2 | 5 |\n| 3 | 4 |\n| 4 | 3 |\n| 5 | 2 |\n| 6 | 1 |\n\nSono **6** coppie.\n\n**3. Probabilità**\n\n$$P = \\frac{\\text{casi favorevoli}}{\\text{casi possibili}} = \\frac{6}{36} = \\frac{1}{6} \\approx 0{,}1667$$\n\n## Nota\n\n7 è la somma più probabile: con 6 coppie su 36 supera di poco, per esempio, il 6 o l'8 (5 coppie ciascuno, cioè 5/36). La somma 7 si ottiene esattamente due volte più spesso che il 2 o il 12 (1 coppia ciascuno, 1/36).",
+  "wall_s": 5.2,
+  "tok_s": 73.7
+ },
+ {
+  "n": 3,
+  "q": "Un'automobile di 1000 kg che viaggia a 72 km/h frena fino a fermarsi. Qual e' la sua energia cinetica iniziale? Esprimi in joule e kilojoule.",
+  "answer": "## Dati\n\n- massa: $m = 1000\\ \\text{kg}$\n- velocità: $v = 72\\ \\text{km/h}$\n\n## Conversione dell'unità di velocità\n\n$$v = 72\\ \\frac{\\text{km}}{\\text{h}} = \\frac{72 \\times 1000\\ \\text{m}}{3600\\ \\text{s}} = 20\\ \\text{m/s}$$\n\n## Calcolo dell'energia cinetica\n\n$$E_k = \\frac{1}{2}mv^2$$\n\n$$E_k = \\frac{1}{2}(1000\\ \\text{kg})(20\\ \\text{m/s})^2 = \\frac{1}{2}(1000)(400)$$\n\n$$\\boxed{E_k = 2{,}0 \\times 10^5\\ \\text{J} = 200\\ \\text{kJ}}$$\n\n## Nota\n\nQuesta energia, durante la frenata, viene trasformata in calore (dissipata dai freni e dagli pneumatici). Osserviamo che l'energia cinetica dipende dal **quadrato** della velocità: se l'automobile avesse viaggiato a 144 km/h (il doppio), l'energia sarebbe quattro volte maggiore, cioè 800 kJ — motivo per cui la distanza di frenata cresce molto più rapidamente con la velocità.",
+  "wall_s": 4.8,
+  "tok_s": 87.7
+ },
+ {
+  "n": 4,
+  "q": "Quanti grammi di anidride carbonica (CO2) si producono bruciando completamente 1 mole di etanolo (C2H5OH)? Mostra la reazione e il calcolo (PM: C=12, H=1, O=16).",
+  "answer": "## Reazione di combustione\n\nL'etanolo brucia completamente in presenza di ossigeno dando anidride carbonica e acqua:\n\n$$\\mathrm{C_2H_5OH} + 3\\,\\mathrm{O_2} \\rightarrow 2\\,\\mathrm{CO_2} + 3\\,\\mathrm{H_2O}$$\n\n**Verifica dell'balance:**\n- Carbonio: 2 a sinistra → 2 a destra ✔\n- Idrogeno: 6 a sinistra → 3×2 = 6 a destra ✔\n- Ossigeno: 1 + 3×2 = 7 a sinistra → 2×2 + 3 = 7 a destra ✔\n\n## Masse molari (con PM: C=12, H=1, O=16)\n\n| Sostanza | Calcolo | PM |\n|---|---|---|\n| C₂H₅OH | 2(12) + 6(1) + 16 | **46 g/mol** |\n| O₂ | 2(16) | 32 g/mol |\n| CO₂ | 12 + 2(16) | **44 g/mol** |\n| H₂O | 2(1) + 16 | 18 g/mol |\n\n## Calcolo\n\nDall'equazione, il rapporto stechiometrico è:\n\n$$1\\ \\text{mol C}_2\\text{H}_5\\text{OH} : 2\\ \\text{mol CO}_2$$\n\nQuindi 1 mole di etanolo produce **2 moli di CO₂**:\n\n$$m_{\\mathrm{CO_2}} = n \\times PM = 2\\ \\text{mol} \\times 44\\ \\text{g/mol} = \\boxed{88\\ \\text{g}}$$\n\n## Controllo di massa\n\n- Reagenti: 46 g (etanolo) + 3×32 = 96 g (O₂) → **142 g**\n- Prodotti: 88 g (CO₂) + 3×18 = 54 g (H₂O) → **142 g** ✔\n\nLa massa si conserva, come previsto dal principio di conservazione della massa.",
+  "wall_s": 8.6,
+  "tok_s": 82.9
+ },
+ {
+  "n": 5,
+  "q": "Quale imperatore bizantino fece compilare il Corpus Iuris Civilis e in quali anni fu pubblicato? Una frase.",
+  "answer": "L'imperatore Giustino I fece compilare il *Corpus Iuris Civilis*, pubblicato tra il 528 e il 534 d.C. (il *Codex* in edizione originale nel 528 e riedito nel 533, il *Digesto* nel 530 e le *Instutitiones* nel 533).",
+  "wall_s": 70.5,
+  "tok_s": 73.9
+ },
+ {
+  "n": 6,
+  "q": "In diritto costituzionale italiano: quale articolo disciplina il decreto legge e quale il decreto legislativo delega? Spiega in 3 righe le differenze e i limiti principali.",
+  "answer": "## Gli articoli di riferimento\n\n- **Decreto legislativo (decreto delegato): art. 76 Cost.** — Il Governo non può ricevere delega dal Parlamento se non per **materie determinate**, **dentro limiti e criteri di indirizzo** stabiliti nella legge di delegazione. L'art. 77, comma 2, vieta la delega in materia di **matrazioni penali** (c.d. \"riserva di legge\" in materia penale) e, per l'art. 75, non è delegabile il diritto di famiglia, lo status delle persone, la cittadinanza e il diritto elettorale.\n- **Decreto legge: art. 77 Cost.** — Il Governo, in caso di **necessità e urgenza**, adotta provvedimenti provvisori con forza di legge, che devono essere presentati alle Camere per la conversione in legge entro **10 giorni** dalla adozione.\n\n## Differenze e limiti principali (in 3 righe)\n\n1. **Natura e fondamento:** il d.lgs. è un atto *delegato* (art. 76), fondato su una legge di delegazione che ne fissa materie, limiti e criteri di indirizzo; il d.l. è un atto *emergenziale* (art. 77), fondato sulla necessità e urgenza, senza delega parlamentare preventiva.\n2. **Limiti di contenuto:** il d.lgs. è vincolato alla delega e ai suoi criteri; il d.l. è vincolato solo dalla \"necessità e urgenza\" e non può contenere norme che non siano collegabili all'emergenza (giurisprudenza della Corte costituzionale).\n3. **Durata e controllo:** il d.l. decade se non convertito in legge entro 10 giorni (o, in caso di conversione, perde efficacia retroattiva solo per la parte non convertita); il d.lgs. è definitivo, ma è soggetto a controllo di legittimità e, in certi casi, a referendum (art. 75) o a richiesta di riesame parlamentare.",
+  "wall_s": 17.7,
+  "tok_s": 69.7
+ },
+ {
+  "n": 7,
+  "q": "Chi e' l'autore del romanzo 'Il Gattopardo' e in che anno fu pubblicato? Una frase.",
+  "answer": "«Il Gattopardo» fu scritto da Giuseppe Tomasi di Lampedusa e pubblicato nel 1958, poco dopo la sua morte.",
+  "wall_s": 3.0,
+  "tok_s": 85.2
+ },
+ {
+  "n": 8,
+  "q": "Un kWh a quanti joule equivale? Se una lampadina assorbe 10 W, per quante ore funziona con 1 kWh? Mostra il calcolo.",
+  "answer": "## Conversione: 1 kWh in joule\n\nIl kilowatt‑hora è l'energia erogata da una potenza di 1 kW per 1 ora:\n\n$$1\\ \\text{kWh} = 1000\\ \\text{W} \\times 3600\\ \\text{s}$$\n\n$$1\\ \\text{kWh} = 3\\,600\\,000\\ \\text{J} = 3{,}6 \\times 10^{6}\\ \\text{J} = 3{,}6\\ \\text{MJ}$$\n\n(Ricorda che 1 W = 1 J/s, quindi W × s = J.)\n\n## Durata con una lampadina da 10 W\n\nDalla definizione di potenza $P = E/t$ si ricava:\n\n$$t = \\frac{E}{P}$$\n\n**Metodo 1 — in joule:**\n\n$$t = \\frac{3\\,600\\,000\\ \\text{J}}{10\\ \\text{W}} = 360\\,000\\ \\text{s} = \\frac{360\\,000}{3600} = 100\\ \\text{h}$$\n\n**Metodo 2 — direttamente in kWh (più rapido):**\n\n$$t = \\frac{1\\ \\text{kWh}}{10\\ \\text{W}} = \\frac{1000\\ \\text{W·h}}{10\\ \\text{W}} = 100\\ \\text{h}$$\n\n## Risposta\n\n- **1 kWh = 3,6 × 10⁶ J (3,6 MJ)**\n- La lampadina da 10 W funziona **100 ore** (circa 4 giorni accesi continuativamente) con 1 kWh.\n\n*Nota:* il kWh è un'unità di **energia**, non di potenza; è l'unità usata in bolletta proprio perché 1 J sarebbe troppo piccolo per misure domestiche (1 kWh ≈ 3,6 milioni di joule).",
+  "wall_s": 7.3,
+  "tok_s": 92.1
+ },
+ {
+  "n": 9,
+  "q": "Un prodotto aumenta del 20% e poi subisce una riduzione del 20%. Il prezzo finale e' uguale, maggiore o minore di quello iniziale, e di che percentuale?",
+  "answer": "## Risposta\n\nIl prezzo finale è **minore** di quello iniziale, esattamente del **4%**.\n\n## Ragionamento\n\nPartiamo da un prezzo iniziale $P$ (per comodità, $P = 100$).\n\n**Aumento del 20%:**\n$$P_1 = P \\cdot 1{,}20 = 100 \\cdot 1{,}20 = 120$$\n\n**Riduzione del 20% (calcolata sul nuovo prezzo, 120):**\n$$P_2 = P_1 \\cdot 0{,}80 = 120 \\cdot 0{,}80 = 96$$\n\n**Confronto:**\n$$\\frac{P_2}{P} = 1{,}20 \\times 0{,}80 = 0{,}96$$\n\nIl prezzo finale è il 96% di quello iniziale, quindi la perdita è del 4%.\n\n## Perché non torna al valore iniziale?\n\nLe due variazioni percentuali si applicano a **basi diverse**:\n- il +20% si calcola su 100 → +20\n- il −20% si calcola su 120 → −24\n\nLa riduzione, in valore assoluto, è maggiore dell'aumento, perché il 20% di 120 è più di 20.\n\n## Nota generale\n\nDue variazioni percentuali opposte ($+a\\%$ e $-a\\%$) danno sempre:\n$$(1 + \\tfrac{a}{100})(1 - \\tfrac{a}{100}) = 1 - \\tfrac{a^2}{10000}$$\n\ncioè una perdita di $\\dfrac{a^2}{100}\\%$. Con $a = 20$: perdita di $\\dfrac{400}{100} = 4\\%$. ✓\n\n(L'ordine delle due operazioni non conta: il risultato è lo stesso.)",
+  "wall_s": 6.7,
+  "tok_s": 82.2
+ },
+ {
+  "n": 10,
+  "q": "Un triangolo ha i lati di 3, 4 e 5 cm. Che tipo di triangolo e', qual e' l'area in cm2? Mostra il calcolo.",
+  "answer": "## Tipo di triangolo\n\nPer capire la natura del triangolo, si verifica il **teorema di Pitagora**: si confronta il quadrato del lato maggiore con la somma dei quadrati degli altri due.\n\n- Lato maggiore: $5$ cm → $5^2 = 25$\n- Gli altri due lati: $3^2 + 4^2 = 9 + 16 = 25$\n\nPoiché\n\n$$3^2 + 4^2 = 5^2 \\quad (9 + 16 = 25)$$\n\nil triangolo è **rettangolo** (l'angolo di 90° è opposto al lato di 5 cm, che quindi è l'**ipotenusa**, mentre 3 e 4 sono i **cateti**).\n\nEssendo i tre lati tutti diversi, è inoltre un triangolo **scaleno**.\n\n## Area\n\nIn un triangolo rettangolo i cateti sono perpendicolari tra loro, quindi uno può essere usato come base e l'altro come altezza:\n\n$$A = \\frac{b \\cdot h}{2} = \\frac{3 \\cdot 4}{2} = \\frac{12}{2} = \\boxed{6\\ \\text{cm}^2}$$\n\n## Verifica con la formula di Erone\n\nSemiperimetro:\n$$s = \\frac{3+4+5}{2} = 6\\ \\text{cm}$$\n\nArea:\n$$A = \\sqrt{s(s-a)(s-b)(s-c)} = \\sqrt{6 \\cdot (6-3) \\cdot (6-4) \\cdot (6-5)} = \\sqrt{6 \\cdot 3 \\cdot 2 \\cdot 1} = \\sqrt{36} = 6\\ \\text{cm}^2$$\n\nIl risultato coincide. ✔\n\n**Nota:** gli angoli sono 90°, circa 36,9° (opposto al lato 3) e circa 53,1° (opposto al lato 4). Il 3-4-5 è il经典 \"triplo pitagorico\" più usato in pratica (es. per verificare angoli retti in edilizia).",
+  "wall_s": 9.0,
+  "tok_s": 79.6
+ }
+]
