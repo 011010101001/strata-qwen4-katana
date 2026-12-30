@@ -1,0 +1,72 @@
+[
+ {
+  "n": 1,
+  "q": "Qual e' il pH di una soluzione acquosa 0,01 M di NaOH a 25 gradi? Mostra il calcolo in breve.",
+  "answer": "## Risposta: pH = 12\n\n**Calcolo:**\n\nNaOH è una base forte, dissociata completamente:\n\n$$\\text{NaOH} \\rightarrow \\text{Na}^+ + \\text{OH}^-$$\n\nQuindi:\n$$[\\text{OH}^-] = 0{,}01\\ \\text{M} = 10^{-2}\\ \\text{M}$$\n\n**pOH:**\n$$\\text{pOH} = -\\log(10^{-2}) = 2$$\n\n**pH** (a 25 °C, dove pH + pOH = 14):\n$$\\text{pH} = 14 - 2 = \\boxed{12}$$\n\n**Verifica via [H⁺]:**\n$$[\\text{H}^+] = \\frac{K_w}{[\\text{OH}^-]} = \\frac{1{,}0\\times10^{-14}}{1{,}0\\times10^{-2}} = 1{,}0\\times10^{-12}\\ \\text{M} \\;\\Rightarrow\\; \\text{pH} = 12$$\n\n*Nota:* la relazione pH + pOH = 14 vale a 25 °C perché $K_w = 1{,}0\\times10^{-14}$ a quella temperatura.",
+  "wall_s": 5.9,
+  "tok_s": 84.2
+ },
+ {
+  "n": 2,
+  "q": "Sette persone si stringono la mano una sola volta a testa, ognuna con tutte le altre. Quante strette di mano in totale?",
+  "answer": "## Risposta: 21 strette di mano\n\n### Ragionamento\n\n**Metodo 1 — Conteggio con duplicati**\n\nOgni persona stringe la mano alle altre 6. Se contiamo così:\n\n$$7 \\times 6 = 42$$\n\nma ogni stretta di mano è stata contato **due volte** (una volta per ciascuno dei due partecipanti). Quindi:\n\n$$\\frac{7 \\times 6}{2} = \\frac{42}{2} = 21$$\n\n**Metodo 2 — Somma progressiva**\n\n- La 1ª persona stringe la mano a 6 persone\n- La 2ª ne stringe a 5 (già conta quella con la prima)\n- La 3ª ne stringe a 4\n- La 4ª ne stringe a 3\n- La 5ª ne stringe a 2\n- La 6ª ne stringe a 1\n- La 7ª ha già stretto la mano a tutte\n\n$$6 + 5 + 4 + 3 + 2 + 1 = 21$$\n\n**Metodo 3 — Formula combinatoria**\n\nSi tratta di scegliere 2 persone tra 7 (l'ordine non conta):\n\n$$\\binom{7}{2} = \\frac{7!}{2!\\,\\cdot\\,5!} = \\frac{7 \\cdot 6}{2} = 21$$\n\n### In generale\n\nCon $n$ persone il numero di strette di mano è $\\dfrac{n(n-1)}{2}$ — il numero di triangoli, o il numero di spigoli del grafo completo $K_n$.",
+  "wall_s": 5.6,
+  "tok_s": 75.2
+ },
+ {
+  "n": 3,
+  "q": "Con quale trattato e in che anno si concluse la guerra italo-turca che porto' alla conquista italiana della Libia?",
+  "answer": "## Il trattato di Losanna (o di Ouchy), 1912\n\nLa guerra italo‑turca (1911–1912) si concluse con il **trattato di Losanna**, firmato nell'ottobre 1912 a **Ouchy**, quartiere di Losanna (Svizzera) — da cui il nome alternativo di *trattato di Ouchy*. La firma è tradizionalmente collocata tra il 15 e il 18 ottobre 1912.\n\n**Contenuto principale**\n\n- La Porta Sublime **rinunciò alla sovranità** su Tripolitania, Cyrenaica e sulla Libia nel suo complesso, oltre che sul Dodecaneso e sulle isole dell'Egeo.\n- L'Italia occupò quindi i territori, formalizzandoli come propria colonia (la \"Libia italiana\").\n- Fu prevista un'**indennità** annua versata dall'Italia all'Impero ottomano (circa 1 milione di lire per vent'anni).\n- Alla Libia fu riconosciuta nominalmente una forma di autonomia sotto la sovranità italiana, ma in realtà non fu mai attuata.\n\n**Contesto e prolongamenti**\n\n- La guerra era iniziata nel **settembre 1911**, dopo un ultimatum italiano e l'occupazione di Tripoli e Derna; le cause remote erano le ambizioni coloniali italiane e la crisi balcanica, che indebolì l'Impero ottomano.\n- La conquista non fu però \"completa\": la resistenza armata, guidata in parte da **Omar Mukhtar**, continuò fino al **1932**.\n- Il Dodecaneso, che l'Italia aveva occupato nel 1912, fu ceduto formalmente solo con il **trattato di pace di Parigi del 1947**.",
+  "wall_s": 14.7,
+  "tok_s": 73.4
+ },
+ {
+  "n": 4,
+  "q": "Quanto vale la velocita' della luce nel vuoto in metri al secondo e quanto tempo impiega la luce del Sole per arrivare sulla Terra?",
+  "answer": "## La velocità della luce nel vuoto\n\n**c = 299 792 458 m/s** (circa 3 × 10⁸ m/s, cioè 300 000 km/s)\n\nQuesto valore è **esatto per definizione**: dal 1983 il metro è definito proprio come la distanza percorsa dalla luce nel vuoto in 1/299 792 458 di secondo. Quindi la velocità della luce non è più \"misurata\", ma fissata di conventione.\n\n## Tempo di percorrenza dalla Terra al Sole\n\nLa distanza media Terra–Sole è di circa **1 unità astronomica (UA)**:\n\n- 1 UA ≈ 149 597 870 km ≈ 1,496 × 10¹¹ m\n\n$$t = \\frac{d}{c} = \\frac{1{,}496 \\times 10^{11}\\ \\text{m}}{2{,}998 \\times 10^{8}\\ \\text{m/s}} \\approx 499\\ \\text{s}$$\n\n**≈ 499 secondi, cioè circa 8 minuti e 19 secondi** (spesso arrotondato a \"8,3 minuti\").\n\n### Nota interessante\nPoiché l'orbita della Terra è ellittica, la distanza varia tra:\n- **perielio** (~147,1 milioni di km) → circa 8 min 11 s\n- **afelio** (~152,1 milioni di km) → circa 8 min 31 s\n\nIn pratica, therefore, la luce del Sole che vedi ora è luce **emessa circa 8 minuti e 20 secondi prima**: se il Sole disparisse improvvisamente, non ci accorgeremmo del cambiamento prima di quel tempo.",
+  "wall_s": 8.3,
+  "tok_s": 79.1
+ },
+ {
+  "n": 5,
+  "q": "Un iceberg galleggia in acqua di mare. Che percentuale approssimativa del suo volume e' sommersa?",
+  "answer": "## Risposta: circa il 90% (più precisamente ~89–90%)\n\n### Il ragionamento\n\nPer il **principio di Archimede**, un corpo galleggiante pesa quanto il fluido displaced (spostato):\n\n$$\\rho_{\\text{ghiaccio}} \\, V_{\\text{totale}} \\, g = \\rho_{\\text{acqua}} \\, V_{\\text{sommerso}} \\, g$$\n\nDa cui:\n\n$$\\frac{V_{\\text{sommerso}}}{V_{\\text{totale}}} = \\frac{\\rho_{\\text{ghiaccio}}}{\\rho_{\\text{acqua}}}$$\n\n### I numeri\n\n| Sostanza | densità |\n|---|---|\n| Ghiaccio | ≈ 917 kg/m³ |\n| Acqua dolce | ≈ 1000 kg/m³ |\n| Acqua di mare | ≈ 1025 kg/m³ |\n\n$$\\frac{917}{1025} \\approx 0{,}895$$\n\nQuindi **circa il 90% del volume è immerso** e solo circa il 10% emerge — il classico \"90% nascosto\" che dà il nome all'espressione *l'iceberg della punta dell'iceberg*.\n\n### Osservazioni\n\n- In **acqua dolce** la frazione sommersa sarebbe 917/1000 ≈ 92%: galleggiare è quindi *leggermente* più \"profondo\" nel mare, perché l'acqua di mare è più densa.\n- La presenza di bolle d'aria nel ghiaccio abbassa la densità effettiva (può scendere a ~850 kg/m³), aumentando l'emersione.\n- Questo è anche il motivo per cui gli iceberg sono pericolosi: la parte sommersa può essere irregolare e spostarsi con le correnti, mentre la quota emergente non dà l'idea reale delle dimensioni.",
+  "wall_s": 9.2,
+  "tok_s": 73.3
+ },
+ {
+  "n": 6,
+  "q": "Quante novelle contiene il Decameron di Boccaccio e quanti sono i narratori della brigata?",
+  "answer": "Il **Decameron** di Giovanni Boccaccio (composto tra il 1348 e il 1353) contiene **100 novelle**, organizzate in **10 giornate** (giornate), nelle quali ciascuna delle 10 persone della brigata racconta **10 novelle**, per un totale di 10 × 10 = 100.\n\nQuanto ai narratori, la brigata è composta da **10 giovani** (sette donne e tre uomini) che, fuggiti da Firenze durante la peste del 1348, si ritirano in campagna fuori Firenze, nei pressi di Villa di Napoli (Agnano), per raccontarsi storie.\n\nI dieci narratori, nell'ordine in cui regnano o raccontano in ciascuna giornata, sono:\n\n**Giornata 1** – Re: **Filostrato**\n**Giornata 2** – Regina: **Pampinea**\n**Giornata 3** – Regina: **Fiammetta**\n**Giornata 4** – Regina: **Emilia**\n**Giornata 5** – Re: **Panfilo**\n**Giornata 6** – Re: **Lauretto**\n**Giornata 7** – Regina: **Elissa**\n**Giornata 8** – Regina: **Neifile**\n**Giornata 9** – Regina: **Filomena**\n**Giornata 10** – Re: **Dioneo**\n\n**Dioneo** ha un ruolo particolare: è l'ultimo a raccontare ogni giornata e si concede la libertà di rompere le regole stabilizzate dagli altri, raccontando novelle più licenziose, burlesche o impreviste.\n\nCuriosità: i nomi dei narratori sono tutti **inventati** (tranne forse Filostrato e Dioneo, che riprendono personaggi di altre opere boccaccesche, come il *Filistrato* e il *Amorosa Visione*), e sono tutti **fittizi**: non corrispondono a persone reali. Inoltre, il nome della brigata, *Decameron*, significa letteralmente \"dieci storie\" (dal greco *déka* = dieci e *hēmera* = giornata",
+  "wall_s": 16.4,
+  "tok_s": 78.0
+ },
+ {
+  "n": 7,
+  "q": "Qual e' il lago piu' profondo del mondo e qual e' la sua profondita' massima?",
+  "answer": "## Il lago più profondo del mondo: il Lago Baikal\n\n**Profondità massima: circa 1.642 metri** (alcune fonti indicano fino a ~1.700 m nella parte più profonda del bacino).\n\n### Dove si trova\nIl Baikal si trova nella **Siberia meridionale**, in Russia, tra la regione di Irkutsk e la Repubblica di Buriatia, agli piedi delle montagne Sayan.\n\n### Perché è così importante\n- **Volume d'acqua:** è il lago di acqua dolce più grande del mondo per volume, con circa **23.000 km³**, cioè circa il **20% dell'acqua dolce non congelata** del pianeta.\n- **Età:** è il lago più antico del mondo, con un'età stimata di **2–3 milioni di anni**.\n- **Ecologia:** ospita una fauna e flora uniche, tra il foca del Baikal (*Pusa sibirica*), la più piccola tra le foche marine d'acqua dolce, e il pesce salmonide endemico *Omba* (*Cottopergobius*/*Procottus*). È patrimonio dell'UNESCO dal 1996.\n- **Geologia:** si trova in una **fossa rift attiva**, dove la crosta terrestre si sta separando; è quindi anche una zona sismica.\n\n### Le altre più profonde\n| Lago | Profondità massima |\n|---|---|\n| Baikal (Russia) | ~1.642 m |\n| Tanganyika (Africa) | ~1.470 m |\n| Mar Caspio (in realtà un mare/lago) | ~1.025 m |\n| Lago Vostok… (antartico, sottoglaciale) | profondità nota solo parzialmente |\n| Lago Ohrid (Macedonia/Albania) | ~293 m |\n\nCuriosità: nel 2023 gli scienziati hanno scoperto nel Baikal milioni di \"grumi\" di metano galleggianti, un fenomeno insolito mai osservato prima in un lago.",
+  "wall_s": 10.7,
+  "tok_s": 69.7
+ },
+ {
+  "n": 8,
+  "q": "In informatica: quanto vale esattamente 0.1 + 0.2 in un double IEEE 754 (64 bit), ed e' uguale a 0.3? Spiega in breve.",
+  "answer": "## Risposta breve\n\n**No, non è uguale a 0.3.** In aritmetica double IEEE 754:\n\n```\n0.1 + 0.2 = 0.3000000000000000444089209850062616169452667236328125\n0.3       = 0.299999999999999988897769753748434595763683319091796875\n```\n\nLa differenza è circa **5.55 × 10⁻¹⁷** (un ulp nell'intorno di 0.3).\n\n## Perché\n\nI double hanno 53 bit di mantissa: 0.1 e 0.2 non hanno rappresentazione binaria finita (sono periodiche in base 2), quindi vengono **arrotondati** al doppio più vicino:\n\n- `0.1` → 0.1000000000000000055511151231257827… (leggermente **più grande** che 0.1)\n- `0.2` → 0.2000000000000000111022302462515654… (leggermente **più grande** che 0.2)\n\nLa somma esatta di questi due valori è 0.30000000000000001665…, che non è rappresentabile come double: viene arrotondata di nuovo al vicino rappresentabile, che è il valore mostrato sopra. Il doppio più vicino a 0.3 invece è *sotto* 0.3, quindi i due risultati differiscono.\n\n## Conseguenze pratiche\n\n```c\n0.1 + 0.2 == 0.3   // false\n```\n\nCosa fare:\n\n- **Confront",
+  "wall_s": 13.6,
+  "tok_s": 97.7
+ },
+ {
+  "n": 9,
+  "q": "In italiano qual e' il plurale corretto di 'braccio' quando parliamo di braccia umane e qual e' quello usato in senso figurato o tecnico (es. bracci di una gru)?",
+  "answer": "## Risposta breve\n\n- **Braccia** (femminile) → per il braccio **anatomico** (umano o animale) e per i **usi figurati**.\n- **Bracci** (maschile) → per il **braccio tecnico/meccanico**: gru, bracci robotici, bracci di una bilancia, bracci di occhiali, bracci di un interferometro, ecc.\n\n## Esempi\n\n**Braccia (femminile, plurale irregolare)**\n- *Si è rotto un braccio* → *ha le due braccia al石膏* / *le braccia del paziente*\n- *Alzò le braccia in segno di resa*\n- *Lavorare con braccia e gambe*\n- *Il braccio della legge* → *le braccia della legge*\n- Unità di misura antica: *due braccia di tessuto*\n\n**Bracci (maschile, plurale regolare)**\n- *I bracci della gru sono estesi*\n- *I bracci robotici dell'armazzen*\n- *I bracci della bilancia*\n- *I bracci degli occhiali* (o \"tempie\")\n- *I bracci dell'interferometro LIGO*\n\n## Perché questa differenza?\n\nIl singolare **braccio** è maschile (dal latino *bracchium*), ma il plurale **braccia** è di origine femminile: deriva da una forma Vulgare *\\*braccia*, rielaborata per analogia con altri nomi femminili (fenomeno simile a *dito/dita*, *manzo/manza*). Nel tempo la lingua ha \"ristorato\" il genere maschile nel plurale tecnico, riservando *braccia* all'uso anatomico e figurato.\n\n## Nota su \"a braccia\"\n\nL'espressione **\"a braccia\"** (braccia incrociate, o \"a braccia conserte\") usa sempre il femminile: *stare a braccia*.\n\n## In sintesi\n\n| Contesto | Plurale corretto |\n|---|---|\n| Braccio umano/animale | **braccia** |\n| Senso figurato (forza, aiuto, legge) | **braccia** |\n| Braccio meccanico/tecnico | **",
+  "wall_s": 18.9,
+  "tok_s": 67.6
+ },
+ {
+  "n": 10,
+  "q": "Quando entra' in vigore la Costituzione della Repubblica Italiana?",
+  "answer": "La Costituzione della Repubblica Italiana è entrata in vigore il **1° gennaio 1948**.\n\nLe tappe principali sono:\n\n- **21–22 dicembre 1947**: l'Assemblea Costituente approva il testo della Costituzione (l'ultima votazione sul testo complessivo si conclude il 22 dicembre).\n- **26 dicembre 1947**: promulgazione da parte di Enrico De Nicola, presidente dell'Assemblea Costituente e capo provvisorio dello Stato.\n- **1° gennaio 1948**: entrata in vigore.\n\nDa quel momento l'Assemblea Costituente, che aveva redatto la Costituzione, si trasformò in parlamento ordinario; le prime elezioni per la Camera dei deputati e il Senato si svolsero nel giugno 1948. La festa nazionale, che si celebrava il 1° giugno (anniversario dell'Unità), è stata successivamente spostata al 4 novembre (la Costituzione non è prevista come \"festa nazionale\" da una legge specifica, ma il 1° gennaio è la data di entrata in vigore often ricordata); la giornata più celebrata istituzionalmente resta comunque il 2 giugno, festa della Repubblica.",
+  "wall_s": 9.2,
+  "tok_s": 76.3
+ }
+]
