@@ -16,6 +16,7 @@ python scripts/test-coder.py --port 8088 --label "Strata Qwen4 256k MTP" --max-t
 |---|---|---|---|---|
 | **Strata Qwen4-35B-A3B GSQ-RCO-Q3_K_XXS, 256k, MTP** | 8088 | **6/7** | **74,9** | fallito solo `add_strings` |
 | Strata Qwen4 (stesso, `--max-tokens 1500`) | 8088 | 3/7 | 74,6 | 4 FAIL per troncamento del blocco |
+| Qwopus3.5-9B-Coder-MTP Q4_K_M, 64k (llama.cpp) | 8097 | **7/7** | 24,3 (comprende prefill) | tutto corretto |
 | Qwen3.8-9B-Distill | 8098 | 5/7 | 41,3 | fail `merge_intervals`, `kth_smallest` |
 
 ### Dettaglio Strata Qwen4 (4096)
@@ -31,7 +32,20 @@ bugfix_default_mutabile PASS  429 tok    7.3 s   59.1 tok/s
 RISULTATO: 6/7 passati | media 74.9 tok/s | 5849 token in 78.1 s
 ```
 
-Output completi: [test-coder-strata-qwen4.txt](test-coder-strata-qwen4.txt), [test-coder-qwen38-9b.txt](test-coder-qwen38-9b.txt).
+Dettaglio Qwopus3.5-9B-Coder (stesso harness, `--max-tokens 4096`):
+
+```
+merge_intervals         PASS   575 tok   37.5 s   15.3 tok/s
+rotated_search          PASS   182 tok    4.8 s   37.6 tok/s
+bugfix_median           PASS    84 tok    7.3 s   11.5 tok/s
+longest_palindrome      PASS   250 tok    6.5 s   38.2 tok/s
+add_strings             PASS   150 tok    4.1 s   36.7 tok/s
+kth_smallest_vincoli    PASS   497 tok   12.6 s   39.5 tok/s
+bugfix_default_mutabile PASS    94 tok    2.6 s   36.3 tok/s
+RISULTATO: 7/7 passati | media 24.3 tok/s | 1832 token in 75.5 s
+```
+
+Output completi: [test-coder-strata-qwen4.txt](test-coder-strata-qwen4.txt), [test-coder-qwopus.txt](test-coder-qwopus.txt), [test-coder-qwen38-9b.txt](test-coder-qwen38-9b.txt).
 
 ### Perché fallisce `add_strings`
 
@@ -40,4 +54,6 @@ Il modello **rifiuta esplicitamente l'input vuoto** (`raise ValueError("non è u
 
 ## Confronto qualità — nota
 
-Qwen4-35B-A3B fa 1,8× la velocità di Qwen3.8-9B-Distill e un task in più; ha fallito un caso limite di input invalido, non la logica.
+- **Qwopus3.5-9B-Coder: 7/7** — l'unico che passa anche `add_strings("", "5")`; robusto sui casi limite, 1/3 della velocità di Qwen4 su Strata.
+- **Qwen4-35B-A3B (Strata): 6/7 a ~75 tok/s** — fallisce solo il caso limite `""` (ValueError intenzionale), logica corretta su tutto il resto; 1,8× più veloce del 9B e 3× di Qwopus.
+- **Qwen3.8-9B-Distill: 5/7** — errori veri: intervalli adiacenti non fusi e kth_smallest sbagliato.
